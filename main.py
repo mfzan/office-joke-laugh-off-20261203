@@ -5,7 +5,7 @@ The program writes a single original joke about office life to
 /output/entry.txt -- one line, well under the 200-character gate.
 
 The joke: the office plant is the only honest performance reviewer.
-It wilts every time the manager says "we're like a family here" --
+It wilts the moment the manager says "we're like a family here" --
 the plant reacts to the corporate-family line the way every worker
 wishes they could. Setup first, turn last, no network, no randomness.
 """
@@ -14,7 +14,7 @@ import os
 
 JOKE = (
     "The office plant is the only honest performance reviewer \u2014 "
-    "it wilts every time my manager says we\u2019re like a family here."
+    "it wilts the moment my manager says we\u2019re like a family here."
 )
 
 # The gate accepts 1-200 characters, a single line, not only whitespace.
